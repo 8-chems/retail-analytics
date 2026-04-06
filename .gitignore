@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+!.env.example
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+mlruns/
+*.db
+# data files are included — generated locally and shipped with the repo
+# data/raw/online_retail.csv
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "sha256": "4d82f6b92a7898298193a49271d346fe4c55ce15f5271eb89d59d63c77c0e091",
+  "generated_date": "2026-04-06",
+  "rows": 40256,
+  "customers": 500,
+  "products": 20,
+  "countries": 10,
+  "date_range": [
+    "2022-01-01",
+    "2023-12-30"
+  ]
+}
